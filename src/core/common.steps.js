@@ -123,8 +123,8 @@ When(
 
 /*-------------------------- ATTENTE COMMUNE --------------------------------*/
 
-When('L\'utilisateur attend {int} secondes', async function (secondes) {
-    await this.backofficePage.waitForTimeout(secondes * 1000);
+When(/^L'utilisateur attends? (\d+) secondes$/, async function (secondes) {
+  await new Promise((resolve) => setTimeout(resolve, Number(secondes) * 1000));
 });
 
 /*-------------------------- OUVERTURE SECTION COMMUNE --------------------------*/

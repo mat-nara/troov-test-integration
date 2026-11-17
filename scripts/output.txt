@@ -1,0 +1,70 @@
+=== RAPPORT D'EXECUTION CUCUMBER - GROUPE: test-meilsearch ===
+
+
+----------------------------------------
+PROFILE: couleur-tres-differente
+----------------------------------------
+Cannot use 'progress-bar' formatter for output to 'stdout' as not a TTY. Switching to 'progress' formatter.
+before init called
+init called
+....before init called
+init called
+...before init called
+init called
+.......
+
+3 scenarios (3 passed)
+8 steps (8 passed)
+2m13.678s (executing steps: 2m13.636s)
+
+[STATUT] : SUCCES
+
+----------------------------------------
+PROFILE: Couleur-proche
+----------------------------------------
+Cannot use 'progress-bar' formatter for output to 'stdout' as not a TTY. Switching to 'progress' formatter.
+before init called
+init called
+....
+
+1 scenario (1 passed)
+2 steps (2 passed)
+0m19.646s (executing steps: 0m19.618s)
+
+[STATUT] : SUCCES
+
+----------------------------------------
+PROFILE: Meme-couleur-detail-contradictoire
+----------------------------------------
+Cannot use 'progress-bar' formatter for output to 'stdout' as not a TTY. Switching to 'progress' formatter.
+before init called
+init called
+....before init called
+init called
+...before init called
+init called
+.......
+
+3 scenarios (3 passed)
+8 steps (8 passed)
+1m42.509s (executing steps: 1m42.466s)
+
+[STATUT] : SUCCES
+
+----------------------------------------
+PROFILE: Couleur-avec-motif-motifs-differents
+----------------------------------------
+Cannot use 'progress-bar' formatter for output to 'stdout' as not a TTY. Switching to 'progress' formatter.
+before init called
+init called
+....before init called
+init called
+...before init called
+init called
+.......
+
+3 scenarios (3 passed)
+8 steps (8 passed)
+1m39.327s (executing steps: 1m39.279s)
+
+[STATUT] : SUCCES

@@ -39,6 +39,7 @@
     "ts-node": "^10.9.2"
   },
   "dependencies": {
+    "resend": "^6.38.1",
     "xlsx": "^0.18.5"
   }
 }
