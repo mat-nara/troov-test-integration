@@ -22,8 +22,11 @@ if (!RESEND_API_KEY) {
   process.exit(1);
 }
 
-// Déclaration adresse mail qui reçoit la notification
+// Déclaration adresse mail qui reçoit la notification,
+/*---------------------------------------------------------------------------*/
 const MAIL_TO = process.env.MAIL_TO || "faniloniainaramahenintsoa@gmail.com";
+/*--------------------------------------------------------------------------------*/
+
 const resend = new Resend(RESEND_API_KEY);
 
 const commands = groups[groupName];
@@ -87,7 +90,7 @@ async function runNextProfile() {
   });
 }
 
-// ---------------------- ENVOI EMAIL (RESEND) ----------------------
+// ----------------------fonction pour  ENVOI EMAIL (RESEND) ----------------------
 async function envoyerEmailEchec(profilesEnEchec, logsComplets) {
   try {
     const { data, error } = await resend.emails.send({
@@ -120,6 +123,7 @@ async function envoyerEmailEchec(profilesEnEchec, logsComplets) {
     console.error(chalk.red(`Erreur inattendue lors de l'envoi de l'e-mail :`), err);
   }
 }
+/*----------------------------------------------------------------------------------------------------*/
 
 // Démarrer l'exécution
 runNextProfile();
